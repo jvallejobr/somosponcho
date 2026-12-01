@@ -2,6 +2,7 @@
   <div class="tejido" aria-hidden="true"></div>
   <div class="wrap foot">
     <span>Poncho. {{ site.tagline }}.</span>
+    {% if site.posts.size > 0 %}<a href="/blog/">Blog</a>{% endif %}
     <a href="mailto:{{ site.email }}">{{ site.email }}</a>
   </div>
 </footer>
