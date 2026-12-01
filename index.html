@@ -44,4 +44,73 @@ h2{font:400 clamp(1.9rem,4vw,2.6rem)/1.1 var(--serif);margin:0 0 40px}
 .audit{border:2px solid var(--ink);border-radius:6px;padding:44px;max-width:760px}
 .audit p{color:var(--mute);margin:0 0 28px;max-width:34em}
 footer{border-top:1px solid var(--line);padding:32px 0 48px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--mute);font-size:.95rem}
-footer
+footer a{color:var(--mute)}
+@media (max-width:1024px){.hero{grid-template-columns:1fr;padding:48px 0 56px}.art svg{margin:0 auto}}
+@media (max-width:760px){.art svg{max-width:260px}.steps{grid-template-columns:1fr;gap:32px}.audit{padding:28px}}
+@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">Poncho.</div>
+  <span class="mini">Clínicas que crecen.</span>
+</header>
+
+<main>
+<div class="hero">
+  <div>
+    <h1>Tu agenda llena de pacientes nuevos, o no pagás nada.</h1>
+    <p class="lead">Un único pago de implementación y después cobramos solo por turno agendado. Solo ganamos cuando vos ganás.</p>
+    <a class="cta" href="https://calendar.app.google/hwVBogSNFdF2CiFH6" target="_blank" rel="noopener">Agendar consulta</a>
+    <p class="note">20 minutos, sin costo ni compromiso. Si no podemos ayudarte, te lo decimos.</p>
+    <p class="note">¿Preferís WhatsApp? <a href="https://wa.me/message/ECCCJMGZSJDTB1">Escribinos</a>.</p>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 320 320">
+      <rect class="draw" pathLength="1" x="30" y="50" width="260" height="230" rx="14" style="animation-delay:0s"/>
+      <line class="draw" pathLength="1" x1="30" y1="104" x2="290" y2="104" style="animation-delay:.5s"/>
+      <line class="draw" pathLength="1" x1="95" y1="28" x2="95" y2="70" style="animation-delay:.8s"/>
+      <line class="draw" pathLength="1" x1="225" y1="28" x2="225" y2="70" style="animation-delay:.9s"/>
+      <path class="draw" pathLength="1" d="M60 150h40M140 150h40M220 150h40M60 200h40M220 200h40M60 245h40M140 245h40" style="animation-delay:1.1s"/>
+      <circle class="draw" pathLength="1" cx="160" cy="205" r="30" style="animation-delay:1.5s"/>
+      <path class="draw" pathLength="1" d="M146 205l10 11 20-24" style="animation-delay:2s"/>
+    </svg>
+  </div>
+</div>
+
+<section id="como">
+  <h2>Cómo funciona</h2>
+  <ol class="steps">
+    <li><span>1</span><h3>Traemos consultas</h3><p>Armamos anuncios en Instagram y Facebook para el tratamiento que más querés vender, y los mostramos a personas de tu zona con interés en ese servicio. Cada semana los ajustamos para que cada consulta te cueste menos.</p></li>
+    <li><span>2</span><h3>Respondemos al instante</h3><p>Cada consulta recibe un mensaje automático en el primer minuto, con el link para elegir horario. Se integra a tu calendario, así que los turnos aparecen donde ya trabajás.</p></li>
+    <li><span>3</span><h3>Agendamos y evitamos los turnos caídos</h3><p>Cuando un paciente falta sin avisar, el horario se pierde. Sumamos confirmación y recordatorios sobre tu agenda actual, y a quien no agendó le escribimos durante la semana siguiente.</p></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Qué sabemos hacer</h2>
+  <ul class="inc">
+    <li>Anuncios y piezas gráficas</li>
+    <li>Página de reserva propia para tu clínica</li>
+    <li>Respuesta automática, recordatorios y seguimiento</li>
+    <li>Reporte mensual con consultas, turnos y costo por turno</li>
+  </ul>
+</section>
+
+<section id="auditoria">
+  <div class="audit">
+    <h2>Te mostramos cuántos pacientes se te están escapando</h2>
+    <p>Escribimos a tu clínica como si fuéramos un paciente nuevo y medimos cuánto tardan en contestar y si vuelven a escribir. Te mostramos qué vimos y 2 o 3 mejoras puntuales, sin costo.</p>
+    <a class="cta" href="https://calendar.app.google/hwVBogSNFdF2CiFH6" target="_blank" rel="noopener">Agendar consulta</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>Poncho. Clínicas que crecen.</span>
+  <a href="mailto:hola@tudominio.com">hola@tudominio.com</a>
+</footer>
+</div>
+</body>
+</html>
