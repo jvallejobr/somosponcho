@@ -56,23 +56,23 @@ Que alguien pregunte y no reserve no significa que no le interese. Quizás estab
 
 En odontología conviven dos tipos de paciente. Uno tiene una urgencia y quiere que lo atiendan hoy. El otro evalúa con calma un tratamiento más caro, como implantes, ortodoncia o diseño de sonrisa.
 
-Para el primero, lo importante es aparecer en el mapa y responder al instante. Para el segundo, explica cómo es la primera consulta, cuánto dura el tratamiento y qué formas de pago aceptas. No olvides a quienes ya te conocen: un recordatorio para el control o la limpieza también llena la agenda.
+Para el primero, lo importante es aparecer en el mapa y responder al instante. Para el segundo, explica cómo es la primera consulta, cuánto dura el tratamiento y qué formas de pago aceptas. No olvides a quienes ya te conocen: un recordatorio para el control o la limpieza también llena la agenda. Más detalles en la [guía para clínicas dentales]({% post_url 2026-12-01-como-conseguir-pacientes-para-una-clinica-dental %}).
 
 ### Cómo conseguir pacientes para una clínica de medicina estética {#medicina-estetica}
 
 Aquí pesa mucho la confianza. El paciente quiere saber quién lo va a atender, qué formación tiene y qué resultado puede esperar de verdad. Muestra al profesional, explica el procedimiento con palabras simples y aclara cuidados y riesgos.
 
-Evita prometer resultados. Antes de publicar fotos de antes y después, revisa las reglas de tu país y pide permiso por escrito al paciente.
+Evita prometer resultados. Antes de publicar fotos de antes y después, revisa las reglas de tu país y pide permiso por escrito al paciente. Sigue en la [guía para medicina estética]({% post_url 2026-12-01-como-conseguir-pacientes-para-medicina-estetica %}).
 
 ### Cómo conseguir pacientes para una clínica de flebología {#flebologia}
 
 Muchas personas con várices o arañitas en las piernas no saben que el especialista se llama flebólogo. Buscan por lo que ven o sienten: "várices", "arañitas en las piernas", "piernas cansadas". Usa esas palabras en tu página y en tu ficha de Google.
 
-Explica cuándo conviene consultar, cómo es la primera visita y qué estudios puedes hacer en la clínica. La información general ayuda al paciente a decidirse, pero el diagnóstico siempre se hace en la consulta.
+Explica cuándo conviene consultar, cómo es la primera visita y qué estudios puedes hacer en la clínica. La información general ayuda al paciente a decidirse, pero el diagnóstico siempre se hace en la consulta. Lee la [guía para clínicas de flebología]({% post_url 2026-12-01-como-conseguir-pacientes-para-una-clinica-de-flebologia %}).
 
 ### Otras clínicas
 
-En dermatología, oftalmología, kinesiología, nutrición o ginecología se aplica la misma idea: habla del problema con las palabras del paciente, deja claro quién lo atiende y haz que reservar sea fácil.
+Tenemos guías para [dermatología]({% post_url 2026-12-01-como-conseguir-pacientes-para-dermatologia %}), [oftalmología]({% post_url 2026-12-01-como-conseguir-pacientes-para-oftalmologia %}), [fisioterapia y kinesiología]({% post_url 2026-12-01-como-conseguir-pacientes-para-fisioterapia-y-kinesiologia %}) y para atraer [pacientes adultos mayores]({% post_url 2026-12-01-como-conseguir-pacientes-adultos-mayores %}). En nutrición, ginecología y otras especialidades se aplica la misma idea: habla del problema con las palabras del paciente, deja claro quién lo atiende y haz que reservar sea fácil.
 
 ## Cómo saber si está funcionando
 
@@ -102,5 +102,3 @@ Sí. La ficha de Google, las opiniones, la respuesta rápida y los recordatorios
 ## Por dónde empezar hoy
 
 Escríbele a tu clínica como si fueras un paciente nuevo y mira qué pasa. Es gratis y en pocos minutos te muestra dónde pierdes citas.
-
-Si prefieres que lo hagamos por ti, mira [cómo funciona Poncho](/#como) y lee las [preguntas frecuentes](/#preguntas).
