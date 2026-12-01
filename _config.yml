@@ -1,8 +1,7 @@
 title: Poncho
 tagline: Clínicas que crecen
 description: >-
-  Captación de pacientes para clínicas estéticas y odontológicas. Anuncios,
-  respuesta inmediata y recordatorios. Pagas por cita agendada.
+  10 citas con pacientes nuevos en 30 días para tu clínica, o no nos pagas.
 url: https://somosponcho.com
 lang: es-419
 locale: es_LA
@@ -19,7 +18,7 @@ plugins:
 defaults:
   - scope: {path: ""}
     values:
-      image: {path: /assets/og.png, width: 1200, height: 630, alt: "Poncho: pacientes nuevos en tu agenda"}
+      image: {path: /assets/og.png, width: 1200, height: 630, alt: "Poncho: 10 citas con pacientes nuevos en 30 días, o no nos pagas"}
   - scope: {path: "", type: posts}
     values: {layout: post}
 author:

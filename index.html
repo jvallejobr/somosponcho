@@ -1,17 +1,20 @@
 ---
 layout: base
-title: Pacientes para clínicas estéticas y odontológicas
-description: Pacientes nuevos para tu clínica estética u odontológica. Un único pago de implementación y después un precio por cada cita agendada.
+title: 10 citas con pacientes nuevos para tu clínica
+description: 10 citas con pacientes nuevos en 30 días para tu clínica, o no nos pagas. Tú y tu equipo solo atienden.
 ---
 <section class="hero">
   <div class="wrap">
-    <h1>Pacientes nuevos en tu agenda. Pagas por cita agendada.</h1>
+    <h1>10 citas con pacientes nuevos en 30 días, o no nos pagas.</h1>
     <div class="hero-row">
-      <p class="lead">Para clínicas estéticas y odontológicas. Un único pago de implementación y después un precio por cada cita agendada. La inversión en anuncios la pones tú.</p>
+      <div>
+        <p class="lead">Hacemos que la gente de tu zona le escriba a tu clínica, le respondemos en el primer minuto y la anotamos en tu agenda. Ustedes solo atienden.</p>
+        <p class="pregunta">¿Cuánto te deja un paciente nuevo? Multiplícalo por 10.</p>
+      </div>
       <div class="acciones">
-        <a class="cta" href="{{ site.calendario }}" target="_blank" rel="noopener">Agendar consulta</a>
+        <a class="cta" href="{{ site.calendario }}" target="_blank" rel="noopener">Quiero mis 10 citas</a>
         <a class="cta alt" href="{{ site.whatsapp }}" target="_blank" rel="noopener">Escribir por WhatsApp</a>
-        <p class="note">20 minutos, sin costo ni compromiso. Si no podemos ayudarte, te lo decimos.</p>
+        <p class="note">Eliges día y hora para una llamada de 20 minutos, sin costo. Si no podemos ayudarte, te lo decimos.</p>
       </div>
     </div>
   </div>
@@ -20,11 +23,11 @@ description: Pacientes nuevos para tu clínica estética u odontológica. Un ún
 
 <section class="escena wrap" id="como">
   <div class="pasos">
-    <h2>Cómo funciona</h2>
+    <h2>Así se llena tu agenda</h2>
     <ol>
-      <li><h3>Traemos consultas</h3><p>Armamos anuncios en Instagram y Facebook para el tratamiento que más quieres vender y los mostramos a personas de tu zona con interés en ese servicio. Cada semana los ajustamos para bajar el costo de cada consulta.</p></li>
-      <li><h3>Respondemos al instante</h3><p>Cada consulta recibe un mensaje automático en el primer minuto, con el enlace para elegir horario. Se integra a tu calendario, así que las citas aparecen donde ya trabajas.</p></li>
-      <li><h3>Agendamos y evitamos ausencias</h3><p>Cuando un paciente falta sin avisar, el horario se pierde. Sumamos confirmación y recordatorios sobre tu agenda actual, y a quien no agendó le escribimos durante la semana siguiente.</p></li>
+      <li><h3>La gente de tu zona te escribe</h3><p>Mostramos tu clínica en Instagram y Facebook a personas de tu zona. Tú nos dices qué servicio quieres vender más y empezamos por ahí.</p></li>
+      <li><h3>Nadie se queda sin respuesta</h3><p>Cada persona que escribe recibe un mensaje en el primer minuto, aunque tu recepción esté ocupada o cerrada. Ahí mismo elige el horario que le queda mejor.</p></li>
+      <li><h3>La cita queda en tu agenda</h3><p>Aparece donde ya trabajas. Le pedimos al paciente que confirme y se la recordamos, para que no pierdas ese horario. Y a quien no reservó, le volvemos a escribir durante la semana.</p></li>
     </ol>
   </div>
   <div class="lienzo">{% include agenda.html %}</div>
@@ -32,57 +35,55 @@ description: Pacientes nuevos para tu clínica estética u odontológica. Un ún
 
 <section class="demo">
   <div class="wrap demo-grid">
-    <div>
-      <h2>Una consulta a las 9 de la noche también se responde</h2>
-      <p class="mute">Así se ve una conversación. Es un ejemplo: los textos se adaptan a tu clínica.</p>
-      <button class="repetir" id="repetir" type="button" hidden>Repetir ejemplo</button>
-    </div>
+    <h2>Te escriben a las 9 de la noche. Ya tienen respuesta.</h2>
     <ol class="chat" id="chat" aria-label="Conversación de ejemplo">
-      <li class="in"><p>Hola, quería consultar por una limpieza facial.</p><time>21:14</time></li>
-      <li class="out"><p>¡Hola! Gracias por escribir a la clínica. Puedes elegir el horario que te quede mejor aquí: <u>ver horarios</u></p><time>21:14</time></li>
-      <li class="in"><p>Listo, elegí el jueves a las 11.</p><time>21:17</time></li>
-      <li class="out"><p>Tu cita quedó agendada para el jueves a las 11:00. Te enviaremos un recordatorio antes.</p><time>21:17</time></li>
+      <li class="in"><p>Hola, ¿atienden esta semana? Es mi primera vez.</p><time>21:14</time></li>
+      <li class="out"><p>¡Hola! Gracias por escribir a la clínica. Sí, elige el horario que te quede mejor: <u>ver horarios</u></p><time>21:14</time></li>
+      <li class="ev"><p>El paciente abre el enlace y reserva el jueves a las 11:00</p></li>
+      <li class="out"><p>¡Listo! Tu cita quedó agendada para el jueves a las 11:00.</p><time>21:16</time></li>
+      <li class="ev"><p>Miércoles, un día antes</p></li>
+      <li class="out"><p>Te recordamos tu cita de mañana a las 11:00. ¿Nos confirmas que vienes?</p><time>10:00</time></li>
+      <li class="in"><p>Sí, ahí estaré.</p><time>10:04</time></li>
     </ol>
   </div>
 </section>
 
 <section class="wrap hacemos">
-  <h2>Qué hacemos</h2>
+  <h2>Todo esto lo hacemos por ti</h2>
   <ul>
-    <li>Anuncios y piezas gráficas <small>Las piezas se cotizan aparte</small></li>
-    <li>Página de reserva propia para tu clínica</li>
-    <li>Respuesta automática, recordatorios y seguimiento</li>
-    <li>Reporte mensual con consultas, citas y costo por cita</li>
+    <li>Que tu clínica aparezca ante la gente de tu zona</li>
+    <li>Una página donde tus pacientes eligen día y hora</li>
+    <li>Respuesta en el primer minuto a cada mensaje</li>
+    <li>Recordatorios para que falten menos</li>
+    <li>Un mensaje más a quien preguntó y no reservó</li>
+    <li>Un resumen al mes: cuántos escribieron, cuántos reservaron y cuánto te costó cada cita</li>
   </ul>
 </section>
 
-<section class="wrap pago" id="pago">
-  <h2>Cómo se paga</h2>
-  <dl>
-    <div><dt>Implementación</dt><dd>Un único pago al empezar.</dd></div>
-    <div><dt>Cita agendada</dt><dd>Un precio fijo por cada paciente que reserva.</dd></div>
-    <div><dt>Anuncios</dt><dd>La inversión en Instagram y Facebook la paga la clínica.</dd></div>
-    <div><dt>Creatividades</dt><dd>Se cotizan aparte, según lo que necesites.</dd></div>
-  </dl>
+<section class="garantia">
+  <div class="wrap">
+    <h2>Si en 30 días no sumamos 10 citas, seguimos gratis hasta que las tengas.</h2>
+    <p>Desde el día 31 no nos pagas nada más hasta llegar a 10. Nosotros seguimos haciendo todo el trabajo. Tú solo sigues poniendo los anuncios.</p>
+  </div>
 </section>
 
-<section class="wrap faq">
+<section class="wrap faq" id="preguntas">
   <h2>Preguntas frecuentes</h2>
   <div>
-    <details><summary>¿Qué cuenta como cita agendada?</summary><p>Una reserva que un paciente hace en tu agenda a partir de las consultas que generamos.</p></details>
-    <details><summary>¿Se cobra si el paciente no asiste?</summary><p>Sí, el cobro es por cita agendada. Por eso sumamos confirmación y recordatorios, para reducir las ausencias.</p></details>
-    <details><summary>¿Quién paga los anuncios?</summary><p>La clínica. La inversión publicitaria va aparte de lo que cobra Poncho.</p></details>
-    <details><summary>¿Tengo que cambiar mi sistema de citas?</summary><p>No. Trabajamos sobre la agenda que ya usas.</p></details>
-    <details><summary>¿Las piezas gráficas están incluidas?</summary><p>No, se cotizan aparte según lo que necesites.</p></details>
+    <details open><summary>¿Cómo trabajamos?</summary><p>Primero hablamos 20 minutos para ver si podemos ayudarte. Si es así, dejamos todo listo: los anuncios, los mensajes y las reservas conectadas a la agenda que ya usas. No nos pagas nada al empezar. Cuando llegas a 10 citas, pagas la puesta en marcha, una sola vez, y después un precio fijo por cada cita agendada. Si en 30 días no las tienes, seguimos gratis hasta que las tengas. Los anuncios los pagas aparte.</p></details>
+    <details><summary>¿Qué cuenta como una cita?</summary><p>Un paciente nuevo que nos escribió y reservó un día y una hora en tu agenda. Cuenta aunque después falte. Por eso le pedimos que confirme y se la recordamos.</p></details>
+    <details><summary>¿Qué significa que trabajan gratis?</summary><p>Que desde el día 31 no nos pagas nada más hasta que llegues a 10 citas. Lo único que sigues pagando son los anuncios.</p></details>
+    <details><summary>¿Qué necesitan de mí para cumplir?</summary><p>Horarios libres en tu agenda y que se mantenga el monto para anuncios que acordamos. Los 30 días empiezan cuando los anuncios salen. Todo queda por escrito antes de empezar.</p></details>
+    <details><summary>¿Tengo que cambiar mi agenda?</summary><p>No. Trabajamos con la que ya usas, o te ayudamos a adaptar tu sistema.</p></details>
   </div>
 </section>
 
 <section class="audit" id="auditoria">
   <div class="wrap">
-    <h2>Te mostramos cuántos pacientes se te están escapando</h2>
+    <h2>¿Cuántos pacientes pierdes por no contestar a tiempo?</h2>
     <div>
-      <p>Escribimos a tu clínica como si fuéramos un paciente nuevo y medimos cuánto tardan en contestar y si vuelven a escribir. Te mostramos qué vimos y 2 o 3 mejoras puntuales, sin costo.</p>
-      <a class="cta" href="{{ site.calendario }}" target="_blank" rel="noopener">Agendar consulta</a>
+      <p>Lo averiguamos gratis. Le escribimos a tu clínica como si fuéramos un paciente nuevo, medimos cuánto tardan en contestar y te mostramos 2 o 3 cosas para mejorar.</p>
+      <a class="cta" href="{{ site.calendario }}" target="_blank" rel="noopener">Quiero mis 10 citas</a>
     </div>
   </div>
 </section>
