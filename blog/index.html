@@ -1,0 +1,13 @@
+---
+layout: base
+title: Blog
+description: Ideas prácticas para captar pacientes y cuidar la agenda de tu clínica estética u odontológica.
+sitemap: false
+---
+<section class="wrap blog">
+  <h1>Blog</h1>
+  {% if site.posts.size == 0 %}<p class="mute">Todavía no hay artículos. Mientras tanto, conoce <a href="/#como">cómo funciona Poncho</a>.</p>{% else %}
+  <ul>{% for post in site.posts %}
+    <li><a href="{{ post.url }}">{{ post.title }}</a><p class="mute">{{ post.description | default: post.excerpt | strip_html | truncate: 160 }}</p></li>{% endfor %}
+  </ul>{% endif %}
+</section>

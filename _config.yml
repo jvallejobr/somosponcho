@@ -1,0 +1,27 @@
+title: Poncho
+tagline: Clínicas que crecen
+description: >-
+  Captación de pacientes para clínicas estéticas y odontológicas. Anuncios,
+  respuesta inmediata y recordatorios. Pagas por cita agendada.
+url: https://somosponcho.com
+lang: es-419
+locale: es_LA
+email: hola@somosponcho.com
+logo: /favicon.svg
+calendario: https://calendar.app.google/hwVBogSNFdF2CiFH6
+whatsapp: https://wa.me/message/ECCCJMGZSJDTB1
+timezone: America/Argentina/Buenos_Aires
+permalink: /blog/:title/
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+defaults:
+  - scope: {path: ""}
+    values:
+      image: {path: /assets/og.png, width: 1200, height: 630, alt: "Poncho: pacientes nuevos en tu agenda"}
+  - scope: {path: "", type: posts}
+    values: {layout: post}
+author:
+  type: Organization
+  name: Poncho

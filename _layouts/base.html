@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+{% seo %}
+{% if page.url == "/blog/" and site.posts.size == 0 or page.noindex %}<meta name="robots" content="noindex">{% endif %}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+{% if site.posts.size > 0 %}{% feed_meta %}{% endif %}
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","@id":"{{ site.url }}/#organizacion","name":"Poncho","url":"{{ site.url }}/","logo":"{{ site.url }}/favicon.svg","email":"{{ site.email }}","slogan":"{{ site.tagline }}"}
+</script>
+<script>document.documentElement.classList.add('js')</script>
+<script src="/assets/js/scene.js" defer></script>
+{% endif %}
+</head>
+<body>
+<a class="skip" href="#contenido">Ir al contenido</a>
+{% include header.html %}
+<main id="contenido">
+{{ content }}
+</main>
+{% include footer.html %}
+</body>
+</html>
