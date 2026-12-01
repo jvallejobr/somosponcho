@@ -113,13 +113,23 @@ footer .tejido{margin-top:clamp(40px,6vw,80px)}
 .top nav a:not(.keep){display:none}
 .hero-row,.demo-grid,.faq,.audit .wrap{grid-template-columns:minmax(0,1fr)}
 .acciones{justify-self:start}
-.escena{display:block}
-.escena{display:flex;flex-direction:column;gap:0}
-.lienzo{order:-1;height:50vh;height:50svh;background:#000;z-index:1;padding-block:16px;align-items:stretch}
-.agenda{height:100%;font-size:.72rem}
-.dias,.celdas{gap:2px}
-.pasos{padding-top:40px}
-.pasos li{min-height:60vh;justify-content:flex-start;padding-top:40px}
+.escena{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(16px,5vw,48px)}
+.pasos{display:contents}
+.pasos h2{grid-column:1/-1;margin-bottom:40px}
+.pasos li{min-height:0;padding-bottom:88px}
+.pasos li:last-child{padding-bottom:0}
+.pasos h3{font-size:clamp(1.65rem,4.6vw,2.3rem);margin-bottom:12px}
+.pasos p{line-height:1.55}
+.lienzo{top:14vh;top:14svh;height:66vh;height:66svh;max-height:560px;align-self:start;align-items:stretch}
+.agenda{height:100%;font-size:.75rem}
+.dias,.celdas{gap:3px}
+.dias b{padding-bottom:8px}
+}
+@media (max-width:600px){
+.escena{grid-template-columns:minmax(0,1fr) clamp(96px,31vw,136px)}
+.dias,.celdas{grid-template-columns:2.9em repeat(2,1fr)}
+.agenda :is(.dias,.celdas)>:is(:nth-child(7n+2),:nth-child(7n+5),:nth-child(7n+6),:nth-child(7n)){display:none}
+.pasos p{font-size:1rem}
 }
 @media (max-width:480px){.acciones .cta{width:100%;text-align:center}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

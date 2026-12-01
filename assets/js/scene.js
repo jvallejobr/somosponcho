@@ -13,7 +13,7 @@
   var pedido=false;
   function pintar(){
     pedido=false;
-    var eje=innerHeight*(innerWidth>860?.75:.85);
+    var eje=innerHeight*.75;
     var av=[].map.call(pasos,function(p){
       var r=p.getBoundingClientRect();
       return Math.max(0,Math.min(1,(eje-r.top)/(r.height*.55)));
