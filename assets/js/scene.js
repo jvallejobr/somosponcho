@@ -69,6 +69,42 @@
   var celdas=[].slice.call(agenda.querySelectorAll('i[class]')),suma=document.getElementById('suma');
   celdas.forEach(function(c,i){c.orden=((i*29)%celdas.length)/celdas.length;});
   agenda.classList.add('vivo');
+  // La agenda se fija mientras pasan los pasos y se suelta al final, con curvas suaves en las dos puntas
+  // (en vez del sticky del navegador, que frena en seco).
+  var lienzo=agenda.closest('.lienzo'),escena=lienzo.parentElement,dL=0,eL=0,vL=0,tL=0,yL=scrollY,velL=0,vivaL=false,SUAVE=130;
+  lienzo.classList.add('mueve');
+  function q(g){return g<=-SUAVE?0:g>=SUAVE?g:(g+SUAVE)*(g+SUAVE)/(4*SUAVE);} // rampa con puntas suaves
+  function q2(g){return Math.abs(g)<SUAVE?1/(2*SUAVE):0;}
+  function metaL(){
+    var t0=lienzo.getBoundingClientRect().top-dL,alto=lienzo.offsetHeight;
+    var fijo=innerWidth<=860?innerHeight*.14:Math.max(0,(innerHeight-alto)/2);
+    var v=fijo-t0,M=Math.max(0,escena.getBoundingClientRect().bottom-(t0+alto));
+    return {m:q(v)-q(v-M),curva:q2(v)-q2(v-M)};
+  }
+  // Al fijarse y al soltarse siente la inercia del giro y rebota un poquito; mientras está fija no se mueve.
+  function resorteL(t){
+    var dt=Math.min(.032,(t-tL)/1000||0);tL=t;
+    var y=scrollY,d=y-yL;yL=y;
+    velL+=((dt?d/dt:0)-velL)*Math.min(1,dt*16);
+    var l=metaL();
+    vL+=(-70*eL-6.5*vL-.3*l.curva*Math.min(velL*velL,1.44e6))*dt;
+    eL+=vL*dt;
+    dL=l.m+eL;
+    lienzo.style.transform='translate3d(0,'+dL.toFixed(1)+'px,0)';
+    if(d===0&&Math.abs(velL)<5&&Math.abs(eL)<.05&&Math.abs(vL)<.5){eL=0;vL=0;vivaL=false;return;}
+    requestAnimationFrame(resorteL);
+  }
+  function ubicar(){if(!vivaL){vivaL=true;tL=performance.now();yL=scrollY;requestAnimationFrame(resorteL);}}
+  // El contador llega a su número con inercia, no de a saltos.
+  var mostrado=0,objetivo=0,contando=false,tc=0;
+  function contar(t){
+    var dt=Math.min(.05,(t-tc)/1000||0);tc=t;
+    mostrado+=(objetivo-mostrado)*(1-Math.exp(-dt*5));
+    if(Math.abs(objetivo-mostrado)<.4)mostrado=objetivo;
+    var txt=String(Math.round(mostrado));
+    if(suma.textContent!==txt)suma.textContent=txt;
+    if(mostrado!==objetivo)requestAnimationFrame(contar);else contando=false;
+  }
   // Chat: cada mensaje aparece al bajar y se va al subir.
   var chat=document.getElementById('chat'),mensajes=[].slice.call(chat.children);
   chat.classList.add('vivo');
@@ -87,8 +123,9 @@
       total+=s;
       if(c.dataset.s!==String(s))c.dataset.s=s;
     });
-    var n=Math.round(100*total/(3*celdas.length));
-    if(suma.textContent!==String(n))suma.textContent=n;
+    objetivo=Math.round(100*total/(3*celdas.length));
+    if(!contando&&mostrado!==objetivo){contando=true;tc=performance.now();requestAnimationFrame(contar);}
+    ubicar();
     var base=chat.getBoundingClientRect().top-chat.offsetTop,linea=innerHeight*.8;
     mensajes.forEach(function(li){li.classList.toggle('ver',base+li.offsetTop<linea);});
   }

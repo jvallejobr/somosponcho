@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
 {% seo %}
-{% if page.url == "/blog/" and site.posts.size == 0 or page.noindex %}<meta name="robots" content="noindex">{% endif %}
+{% assign blog_vacio = false %}{% if page.url == "/blog/" and site.posts.size == 0 %}{% assign blog_vacio = true %}{% endif %}{% if page.noindex or blog_vacio %}<meta name="robots" content="noindex">{% endif %}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>

@@ -9,6 +9,8 @@ email: hola@somosponcho.com
 logo: /favicon.svg
 calendario: https://calendar.app.google/hwVBogSNFdF2CiFH6
 whatsapp: https://wa.me/message/ECCCJMGZSJDTB1
+# Dirección de la planilla (Google Apps Script) donde llegan las respuestas del formulario. Vacía: no se guardan.
+formulario: ""
 instagram: https://www.instagram.com/somosponcho.ok/
 facebook: https://www.facebook.com/profile.php?id=61597137268725
 social:

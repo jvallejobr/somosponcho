@@ -1,0 +1,100 @@
+---
+layout: base
+title: Cuéntanos más de ti
+description: Cuéntanos sobre tu clínica y elige día y hora para hablar con Poncho.
+permalink: /aplicar/
+sitemap: false
+noindex: true
+---
+<section class="wrap aplicar">
+  <div class="aplicar-intro">
+    <h1>Cuéntanos más de ti.</h1>
+  </div>
+
+  <form class="form" id="form" novalidate>
+    <fieldset>
+      <legend>¿Cuánto te deja tu tratamiento más rentable, por paciente?</legend>
+      <div class="opciones">
+        <label><input type="radio" name="ticket" value="menos de 500" required><span>Menos de 500 USD</span></label>
+        <label><input type="radio" name="ticket" value="500 a 1.500"><span>500 a 1.500 USD</span></label>
+        <label><input type="radio" name="ticket" value="más de 1.500"><span>Más de 1.500 USD</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>¿Cuánto puedes invertir por mes en anuncios?</legend>
+      <div class="opciones">
+        <label><input type="radio" name="inversion" value="menos de 1.000" required><span>Menos de 1.000 USD</span></label>
+        <label><input type="radio" name="inversion" value="1.000 a 3.000"><span>1.000 a 3.000 USD</span></label>
+        <label><input type="radio" name="inversion" value="más de 3.000"><span>Más de 3.000 USD</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>¿Cuántos pacientes nuevos más puedes atender por semana?</legend>
+      <div class="opciones">
+        <label><input type="radio" name="capacidad" value="menos de 25" required><span>Menos de 25</span></label>
+        <label><input type="radio" name="capacidad" value="25 a 50"><span>25 a 50</span></label>
+        <label><input type="radio" name="capacidad" value="más de 50"><span>Más de 50</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>¿Cuántas sedes tiene tu clínica?</legend>
+      <div class="opciones">
+        <label><input type="radio" name="sedes" value="1" required><span>1</span></label>
+        <label><input type="radio" name="sedes" value="2 o 3"><span>2 o 3</span></label>
+        <label><input type="radio" name="sedes" value="4 o más"><span>4 o más</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>¿Quién decide si trabajamos juntos?</legend>
+      <div class="opciones">
+        <label><input type="radio" name="decision" value="yo" required><span>Yo</span></label>
+        <label><input type="radio" name="decision" value="yo con un socio"><span>Yo con un socio</span></label>
+        <label><input type="radio" name="decision" value="otra persona"><span>Otra persona</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="datos">
+      <legend>¿Cómo te contactamos?</legend>
+      <div class="campos">
+        <label class="campo"><span>Tu nombre</span><input name="nombre" autocomplete="name" required></label>
+        <label class="campo"><span>Clínica</span><input name="clinica" autocomplete="organization" required></label>
+        <label class="campo"><span>Especialidad</span>
+          <select name="especialidad" required>
+            <option value="" selected disabled>Elige una</option>
+            <option>Odontología</option><option>Medicina estética</option><option>Cirugía plástica</option>
+            <option>Dermatología</option><option>Flebología</option><option>Oftalmología</option>
+            <option>Fertilidad</option><option>Fisioterapia y kinesiología</option><option>Otra</option>
+          </select>
+        </label>
+        <label class="campo"><span>Ciudad</span><input name="ciudad" autocomplete="address-level2" required></label>
+        <label class="campo"><span>WhatsApp</span><input name="whatsapp" type="tel" autocomplete="tel" required></label>
+        <label class="campo"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+      </div>
+    </fieldset>
+
+    <p class="error" id="error" role="alert" hidden>Falta responder: <span id="faltan"></span>.</p>
+    <button class="cta enviar" type="submit">Enviar</button>
+    <p class="note">Usamos tus datos solo para responderte sobre Poncho. No los compartimos con nadie.</p>
+  </form>
+
+  <div class="salida" id="si" hidden tabindex="-1">
+    <h2>Gracias. Elige día y hora para hablar.</h2>
+    <p class="lead">Es una llamada de 20 minutos, sin costo: vemos tu clínica y te mostramos cómo llegar a los 100 pacientes.</p>
+    <p class="aviso" id="aviso-decide" hidden>Si decide otra persona, súmala a la llamada: así respondemos todas las dudas de una vez.</p>
+    <a class="cta" href="{{ site.calendario }}" target="_blank" rel="noopener">Elegir día y hora</a>
+    <p class="wpp">¿Tienes preguntas? <a href="{{ site.whatsapp }}" target="_blank" rel="noopener">Háblanos por WhatsApp</a></p>
+  </div>
+
+  <div class="salida" id="no" hidden tabindex="-1">
+    <h2>Gracias por contarnos de tu clínica.</h2>
+    <p class="lead">Estamos trabajando para ayudar a clínicas como la tuya y te vamos a avisar cuando tengamos una solución para ti. Mientras tanto, aquí está nuestra guía para escalar clínicas.</p>
+    <a class="cta" href="/assets/guia-como-escalar-tu-clinica.pdf" download>Descargar la guía</a>
+    <p class="wpp">Cualquier duda, escríbenos a <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  </div>
+</section>
+<script>window.PONCHO_FORM={{ site.formulario | default: '' | jsonify }};</script>
+<script src="/assets/js/aplicar.js?v={{ site.time | date: '%s' }}" defer></script>
