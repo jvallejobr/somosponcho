@@ -1,7 +1,7 @@
 title: Poncho
 tagline: Clínicas que crecen
 description: >-
-  10 citas con pacientes nuevos en 30 días para tu clínica, o no nos pagas.
+  100 pacientes nuevos en 30 días para tu clínica, o no nos pagas. Nos encargamos de todo.
 url: https://somosponcho.com
 lang: es-419
 locale: es_LA
@@ -9,6 +9,13 @@ email: hola@somosponcho.com
 logo: /favicon.svg
 calendario: https://calendar.app.google/hwVBogSNFdF2CiFH6
 whatsapp: https://wa.me/message/ECCCJMGZSJDTB1
+instagram: https://www.instagram.com/somosponcho.ok/
+facebook: https://www.facebook.com/profile.php?id=61597137268725
+social:
+  name: Poncho
+  links:
+    - https://www.instagram.com/somosponcho.ok/
+    - https://www.facebook.com/profile.php?id=61597137268725
 timezone: America/Argentina/Buenos_Aires
 permalink: /blog/:title/
 plugins:
@@ -18,7 +25,7 @@ plugins:
 defaults:
   - scope: {path: ""}
     values:
-      image: {path: /assets/og.png, width: 1200, height: 630, alt: "Poncho: 10 citas con pacientes nuevos en 30 días, o no nos pagas"}
+      image: {path: /assets/og.png, width: 1200, height: 630, alt: "Poncho: 100 pacientes nuevos en 30 días, o no nos pagas"}
   - scope: {path: "", type: posts}
     values: {layout: post}
 author:
