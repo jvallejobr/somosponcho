@@ -1,14 +1,12 @@
 // Formulario con dos salidas: si la clínica califica, va a la agenda; si no, recibe la guía.
-// Califica con las tres condiciones de la garantía: tratamiento de 500 USD o más,
-// 1.000 USD por mes o más en anuncios y lugar para 25 pacientes nuevos por semana o más.
+// Por ahora el único filtro es la inversión: califica quien puede poner 500 USD por mes o más en anuncios.
+// Las otras respuestas se guardan en el CRM para preparar la llamada.
 (function(){
   var form=document.getElementById('form');
   if(!form)return;
   var NOMBRES={ticket:'tratamiento más rentable',inversion:'inversión en anuncios',capacidad:'pacientes por semana',sedes:'sedes',decision:'quién decide',nombre:'nombre',clinica:'clínica',especialidad:'especialidad',ciudad:'ciudad',whatsapp:'WhatsApp',email:'email'};
   var CALIFICA={
-    ticket:['500 a 1.500','más de 1.500'],
-    inversion:['1.000 a 3.000','más de 3.000'],
-    capacidad:['25 a 50','más de 50']
+    inversion:['500 a 1.500','más de 1.500']
   };
   var error=document.getElementById('error'),faltan=document.getElementById('faltan');
 
