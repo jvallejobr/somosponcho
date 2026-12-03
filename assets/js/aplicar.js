@@ -39,7 +39,18 @@
     form.hidden=true;
     var intro=document.querySelector('.aplicar-intro');if(intro)intro.hidden=true;
     var salida=document.getElementById(califica?'si':'no');
-    if(califica)document.getElementById('aviso-decide').hidden=datos.get('decision')!=='otra persona';
+    if(califica){
+      document.getElementById('aviso-decide').hidden=datos.get('decision')!=='otra persona';
+      // Abre la agenda (Cal.com) con nombre, email y datos de la clínica ya completos.
+      var agendar=document.getElementById('agendar');
+      try{
+        var url=new URL(agendar.href);
+        url.searchParams.set('name',datos.get('nombre'));
+        url.searchParams.set('email',datos.get('email'));
+        url.searchParams.set('notes',datos.get('clinica')+' ('+datos.get('especialidad')+', '+datos.get('ciudad')+'). WhatsApp: '+datos.get('whatsapp'));
+        agendar.href=url.toString();
+      }catch(err){}
+    }
     salida.hidden=false;
     salida.focus({preventScroll:true});
     window.scrollTo({top:salida.getBoundingClientRect().top+scrollY-120,behavior:'smooth'});

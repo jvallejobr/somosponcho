@@ -7,7 +7,7 @@ lang: es-419
 locale: es_LA
 email: hola@somosponcho.com
 logo: /favicon.svg
-calendario: https://calendar.app.google/hwVBogSNFdF2CiFH6
+calendario: https://cal.com/poncho/20min
 whatsapp: https://wa.me/message/ECCCJMGZSJDTB1
 # Dirección de la planilla (Google Apps Script) donde llegan las respuestas del formulario. Vacía: no se guardan.
 formulario: "https://script.google.com/macros/s/AKfycbw7yZE2kUeZOj4vDgqf9QgVELgdfOYG1s12oZGXiJudqZ8S-tXlDCkqVaGCPZ0VBvnw/exec"
