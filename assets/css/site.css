@@ -73,20 +73,6 @@ a{color:inherit}
 .chat.vivo li:not(.ver){opacity:0;transform:translateY(8px)}
 .hacemos,.faq{padding-top:var(--aire)}
 .intro{margin-top:20px}
-.seis{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(40px,7vw,120px);margin-top:var(--aire);align-items:center}
-.seis h3{font-size:clamp(1.9rem,3vw,2.6rem);line-height:1.05;margin-bottom:20px}
-.seis ol{margin:0;padding:0;list-style:none;counter-reset:s}
-.seis li{counter-increment:s;display:flex;gap:16px;padding-block:12px;border-top:1px solid var(--linea);color:var(--gris)}
-.seis li::before{content:counter(s);color:var(--lana);font-variant-numeric:tabular-nums;min-width:1ch}
-.uno b{display:block;font:400 clamp(10rem,22vw,20rem)/.8 var(--serif);color:var(--lana);background:url(/assets/tejido.svg) 0 50%/auto 36% repeat,linear-gradient(#2c251e,#2c251e);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.uno{display:flex;align-items:center;gap:clamp(20px,3vw,40px)}
-.uno b{flex:none}
-.uno p{font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--gris)}
-.uno strong{display:block;font:400 clamp(1.9rem,3vw,2.6rem)/1.05 var(--serif);color:var(--blanco);margin-bottom:10px}
-.grupos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(28px,4vw,64px);margin-top:clamp(32px,4vw,56px)}
-.grupos h3{font:400 clamp(1.9rem,3vw,2.6rem)/1.05 var(--serif);color:var(--lana);margin-bottom:16px}
-.grupos ul{list-style:none;margin:0;padding:0}
-.grupos li{padding-block:14px;line-height:1.45;border-top:1px solid var(--linea)}
 .cien{font-size:1.28em;line-height:.8;letter-spacing:-.03em}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -170,11 +156,58 @@ footer .tejido{margin-top:clamp(40px,6vw,80px)}
 .salida .wpp{margin-top:20px}
 .aviso{color:var(--lana);margin-top:16px}
 .salida:focus{outline:none}
+/* Comparación, pasos con tiempos, fugas y garantía */
+.compara{padding-top:var(--aire)}
+.compara h2{max-width:20ch}
+.compara table{width:100%;border-collapse:collapse;margin-top:clamp(32px,4vw,56px)}
+.compara thead th{font:400 .95rem/1.3 var(--sans);color:var(--gris);text-align:left;padding:0 0 14px}
+.compara tbody tr{border-top:1px solid var(--linea)}
+.compara tbody th{font:400 clamp(1.4rem,2.2vw,2rem)/1.1 var(--serif);text-align:left;padding:18px 24px 18px 0;width:46%}
+.compara td{padding:18px 24px 18px 0;color:var(--gris);text-decoration:line-through;text-decoration-color:var(--alpaca)}
+.compara td:last-child,.compara thead th:last-child{text-align:right;padding-right:0}
+.compara td:last-child{color:var(--lana);text-decoration:none;font-weight:500}
+.compara thead th:last-child{color:var(--lana)}
+.ademas{margin-top:28px;color:var(--gris);max-width:60ch}
+.ademas b{color:var(--blanco);font-weight:500}
+.compara-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:48px clamp(40px,6vw,96px);align-items:center;margin-top:clamp(32px,4vw,56px)}
+.compara-grid table{margin-top:0}
+.uno{display:flex;align-items:center;gap:clamp(20px,3vw,40px)}
+.uno b{flex:none;display:block;font:400 clamp(10rem,22vw,20rem)/.8 var(--serif);color:var(--lana);background:url(/assets/tejido.svg) 0 50%/auto 36% repeat,linear-gradient(#2c251e,#2c251e);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.uno p{font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--gris)}
+.uno strong{display:block;font:400 clamp(1.9rem,3vw,2.6rem)/1.05 var(--serif);color:var(--blanco);font-weight:400;margin-bottom:10px}
+.garantia p.detalle{max-width:60ch;margin-top:20px;font-size:1.1rem}
+.pasos h3::before{content:none}
+.pasos .t{color:var(--lana);font:400 clamp(1.2rem,1.6vw,1.4rem)/1 var(--serif);margin-bottom:10px}
+.fugas{position:sticky;top:12vh}
+.fugas h2{position:static;font-size:clamp(2.6rem,6vw,5.4rem)}
+.fugas .lead{margin-top:20px}
+.fugas dl{margin:32px 0 0}
+.fugas dl div{padding-block:16px;border-top:1px solid var(--linea)}
+.fugas dt{font:400 clamp(1.4rem,2vw,1.8rem)/1.1 var(--serif);margin-bottom:6px}
+.fugas dd{margin:0;color:var(--gris)}
+.garantia h2{font-size:clamp(3rem,7.4vw,7rem);line-height:.95}
+.garantia .promesa{font:400 clamp(1.6rem,2.8vw,2.5rem)/1.15 var(--serif);max-width:30ch;margin-top:24px}
+.garantia-cta{display:flex;align-items:center;gap:16px 28px;flex-wrap:wrap;margin-top:clamp(40px,5vw,64px)}
+.garantia-cta p{margin:0!important;font-size:1.05rem;font-weight:500}
+.garantia .cta{background:#000;color:#fff;border-color:#000;font-size:1.15rem;padding:18px 32px}
+.garantia .cta:hover{background:var(--alpaca);border-color:var(--alpaca)}
+.garantia :focus-visible{outline-color:#000}
+@media (max-width:860px){
+.fugas{position:static}
+.compara-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+.compara thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.compara tbody tr{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding-block:14px}
+.compara tbody th{grid-column:1;padding:0;width:auto;font-size:1.4rem}
+.compara td{grid-column:1;padding:0;font-size:.95rem}
+.compara td:last-child{grid-column:2;grid-row:1/3;align-self:center}
+}
 @media (max-width:860px){
 .campos{grid-template-columns:minmax(0,1fr)}
 .demo h2{position:static}
 .top nav a:not(.keep){display:none}
-.hero-row,.demo-grid,.faq,.cierre .wrap,.grupos,.seis{grid-template-columns:minmax(0,1fr)}
+.hero-row,.demo-grid,.faq,.cierre .wrap{grid-template-columns:minmax(0,1fr)}
 .acciones{justify-self:stretch}
 .escena{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(16px,5vw,48px)}
 .pasos{display:contents}
@@ -194,5 +227,5 @@ footer .tejido{margin-top:clamp(40px,6vw,80px)}
 .agenda :is(.dias,.celdas)>:is(:nth-child(7n+2),:nth-child(7n+5),:nth-child(7n+6),:nth-child(7n)){display:none}
 .pasos p{font-size:1rem}
 }
-@media (max-width:480px){.acciones .cta,.enviar,.salida .cta{width:100%;text-align:center}}
+@media (max-width:480px){.acciones .cta,.garantia .cta,.enviar,.salida .cta{width:100%;text-align:center}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

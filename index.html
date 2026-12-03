@@ -1,14 +1,14 @@
 ---
 layout: base
 title: 100 pacientes nuevos para tu clínica
-description: 100 pacientes nuevos en 30 días para tu clínica, o no nos pagas. Anuncios, WhatsApp, agenda, recordatorios, reseñas y reportes. Nos encargamos de todo.
+description: "100 pacientes nuevos en 30 días para tu clínica, o no nos pagas. Hacemos todo, del anuncio a la cita confirmada. Tú solo atiendes."
 ---
 <section class="hero">
   <div class="wrap">
     <h1><span class="cien">100</span> pacientes nuevos en 30 días, o no nos pagas.</h1>
     <div class="hero-row">
       <div>
-        <p class="lead">Nos encargamos de todo: los anuncios, las respuestas por WhatsApp, tu agenda, los recordatorios y que tus pacientes vuelvan. Ustedes solo atienden.</p>
+        <p class="lead">Hacemos todo, del anuncio a la cita confirmada. Tú solo atiendes.</p>
         <div class="cuenta">
           <p>¿Cuánto ganas con tu tratamiento más rentable? Si son 300 USD:</p>
           <p class="calc"><span class="sr">300 por 100 pacientes son 30.000 USD.</span><span class="ecu" aria-hidden="true"><span>300</span><span>×</span><b data-x="1">100</b><span>=</span><b data-x="3" data-ceros="2">30000</b><span>USD</span></span></p>
@@ -16,7 +16,7 @@ description: 100 pacientes nuevos en 30 días para tu clínica, o no nos pagas. 
       </div>
       <div class="acciones">
         <a class="cta" href="/aplicar/">Quiero mis 100 pacientes</a>
-        <p class="note">Eliges día y hora para una llamada de 20 minutos, sin costo. Si no podemos ayudarte, te lo decimos. <a href="#garantia">Cómo funciona la garantía</a></p>
+        <p class="note">Llamada de 20 minutos, sin costo. Tomamos hasta {{ site.cupos }} clínicas nuevas por mes. <a href="#garantia">Cómo funciona la garantía</a></p>
         <p class="wpp">¿Tienes preguntas? <a href="{{ site.whatsapp }}" target="_blank" rel="noopener">Háblanos por WhatsApp</a></p>
       </div>
     </div>
@@ -24,13 +24,37 @@ description: 100 pacientes nuevos en 30 días para tu clínica, o no nos pagas. 
   <div class="tejido entrada" aria-hidden="true"></div>
 </section>
 
+<section class="wrap compara" id="servicios">
+  <h2>Hoy necesitas 6 proveedores. Y el paciente se pierde entre uno y otro.</h2>
+  <div class="compara-grid">
+  <div>
+  <table>
+    <thead><tr><th scope="col">Lo que hace falta</th><th scope="col">Hoy lo hace</th><th scope="col">Con Poncho</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Contenido para los anuncios</th><td>un diseñador</td><td>Incluido</td></tr>
+      <tr><th scope="row">Campañas en Instagram y Facebook</th><td>una agencia</td><td>Incluido</td></tr>
+      <tr><th scope="row">Responder el WhatsApp al instante</th><td>tu recepción, cuando puede</td><td>Incluido</td></tr>
+      <tr><th scope="row">Agenda conectada</th><td>otro sistema</td><td>Incluido</td></tr>
+      <tr><th scope="row">Recordatorios y confirmaciones</th><td>a mano</td><td>Incluido</td></tr>
+      <tr><th scope="row">Que los pacientes vuelvan</th><td>nadie</td><td>Incluido</td></tr>
+    </tbody>
+  </table>
+  <p class="ademas"><b>Además:</b> una planilla con cada paciente, reseñas en Google, mensajes a tu base y un reporte cada mes.</p>
+  </div>
+  <div class="uno">
+    <b aria-hidden="true">1</b>
+    <p><strong>Con Poncho, un socio.</strong> Un solo equipo que se hace cargo de que tu clínica crezca, y un solo WhatsApp para pedir lo que necesites.</p>
+  </div>
+  </div>
+</section>
+
 <section class="escena wrap" id="como">
   <div class="pasos">
-    <h2>Así se llena tu agenda</h2>
+    <h2>Cómo llenamos tu agenda en 30 días.</h2>
     <ol>
-      <li><h3>La gente de tu zona te escribe</h3><p>Creamos los anuncios y mostramos tu clínica en Instagram y Facebook a personas de tu zona. Tú nos dices qué tratamiento quieres vender más y empezamos por ahí.</p></li>
-      <li><h3>Nadie se queda sin respuesta</h3><p>Un asistente que conoce tu clínica contesta por WhatsApp en el primer minuto, aunque tu recepción esté ocupada o cerrada. Responde sus preguntas y ahí mismo le ofrece horarios.</p></li>
-      <li><h3>La cita queda en tu agenda</h3><p>Aparece donde ya trabajas. Le pedimos al paciente que confirme y se la recordamos, para que no pierdas ese horario. Y a quien no reservó, le volvemos a escribir durante la semana.</p></li>
+      <li><p class="t">Semana 1</p><h3>Dejamos todo listo</h3><p>Tu asistente de WhatsApp, la agenda conectada y los primeros anuncios.</p></li>
+      <li><p class="t">Día 7</p><h3>Salen los anuncios</h3><p>Para el tratamiento que quieres vender, a la gente de tu zona. Desde acá cuentan los 30 días.</p></li>
+      <li><p class="t">Día 30</p><h3>100 pacientes nuevos</h3><p>Con cita confirmada en tu agenda.</p></li>
     </ol>
   </div>
   <div class="lienzo">{% include agenda.html %}</div>
@@ -38,7 +62,15 @@ description: 100 pacientes nuevos en 30 días para tu clínica, o no nos pagas. 
 
 <section class="demo">
   <div class="wrap demo-grid">
-    <h2>Te escriben a las 9 de la noche. Ya tienen respuesta.</h2>
+    <div class="fugas">
+      <h2>Por qué podemos garantizarlo.</h2>
+      <p class="lead">Un paciente se pierde en tres lugares. Nosotros cubrimos los tres.</p>
+      <dl>
+        <div><dt>Nadie contesta a tiempo.</dt><dd>El asistente responde en el primer minuto, también a las 9 de la noche.</dd></div>
+        <div><dt>Preguntan y no reservan.</dt><dd>Ofrece horarios en el mismo chat y, si no reservan, les vuelve a escribir.</dd></div>
+        <div><dt>Reservan y no vienen.</dt><dd>Les pedimos que confirmen y les recordamos la cita un día antes.</dd></div>
+      </dl>
+    </div>
     <ol class="chat" id="chat" aria-label="Conversación de ejemplo">
       <li class="in"><p>Hola, ¿atienden esta semana? Es mi primera vez.</p><time>21:14</time></li>
       <li class="out"><p>¡Hola! Gracias por escribir a la clínica. Sí, elige el horario que te quede mejor: <u>ver horarios</u></p><time>21:14</time></li>
@@ -51,80 +83,34 @@ description: 100 pacientes nuevos en 30 días para tu clínica, o no nos pagas. 
   </div>
 </section>
 
-<section class="wrap hacemos" id="servicios">
-  <h2>Sistema 100 Ponchos</h2>
-  <p class="lead intro">Todo lo que tu clínica necesita para conseguir pacientes, atenderlos y que vuelvan, en manos de un solo equipo.</p>
-  <div class="grupos">
-    <div>
-      <h3>Conseguimos los pacientes</h3>
-      <ul>
-        <li>Anuncios en Instagram y Facebook</li>
-        <li>Fotos, videos y textos para cada anuncio</li>
-        <li>Una página para tu clínica, si la necesitas</li>
-        <li>Ajustes cada semana para que cada paciente cueste menos</li>
-      </ul>
-    </div>
-    <div>
-      <h3>Los atendemos</h3>
-      <ul>
-        <li>Un asistente de WhatsApp que conoce tus servicios y responde a toda hora</li>
-        <li>Reservas directo en tu agenda</li>
-        <li>Recordatorio y pedido de confirmación antes de cada cita</li>
-        <li>Si alguien pide hablar con una persona, avisamos a tu equipo</li>
-      </ul>
-    </div>
-    <div>
-      <h3>Hacemos que vuelvan</h3>
-      <ul>
-        <li>Todos tus pacientes y consultas en una lista ordenada</li>
-        <li>Pedido de reseña en Google después de cada visita</li>
-        <li>Mensajes y correos para controles, tratamientos y novedades</li>
-        <li>Un reporte cada mes: cuántos escribieron, cuántos vinieron y cuánto costó cada uno</li>
-      </ul>
-    </div>
-  </div>
-  <div class="seis">
-    <div>
-      <h3>Por separado, necesitarías 6 proveedores</h3>
-      <ol>
-        <li>Una agencia de publicidad</li>
-        <li>Un diseñador para los anuncios</li>
-        <li>Alguien que conteste de noche y los fines de semana</li>
-        <li>Un sistema de agenda con recordatorios</li>
-        <li>Un programa para ordenar a tus pacientes</li>
-        <li>Una herramienta para mandar correos</li>
-      </ol>
-    </div>
-    <div class="uno">
-      <b aria-hidden="true">1</b>
-      <p><strong>Con Poncho, un socio.</strong> Un solo equipo que se hace cargo de que tu clínica crezca, y un solo WhatsApp para pedir lo que necesites.</p>
-    </div>
-  </div>
-</section>
-
 <section class="garantia" id="garantia">
   <div class="wrap">
-    <h2>Si en 30 días no llegamos a 100 pacientes nuevos, no nos pagas hasta llegar.</h2>
-    <p>Ni la mensualidad ni las citas confirmadas. Nosotros seguimos haciendo todo el trabajo; tú pagas la implementación al empezar y la inversión en anuncios que acordamos. Y no esperas 30 días para ver algo: la primera semana tu asistente de WhatsApp ya está respondiendo.</p>
+    <h2>Solo ganamos cuando tú ganas.</h2>
+    <p class="promesa">Si en 30 días no llegamos a 100 pacientes nuevos, no nos pagas hasta llegar.</p>
+    <p class="detalle">Ni la mensualidad ni las citas confirmadas. Nosotros seguimos haciendo todo el trabajo; tú pagas la implementación al empezar y la inversión en anuncios que acordamos. Y no esperas 30 días para ver algo: la primera semana tu asistente de WhatsApp ya está respondiendo.</p>
+    <div class="garantia-cta">
+      <a class="cta" href="/aplicar/">Quiero mis 100 pacientes</a>
+      <p>Tomamos hasta {{ site.cupos }} clínicas nuevas por mes.</p>
+    </div>
   </div>
 </section>
 
 <section class="wrap faq" id="preguntas">
   <h2>Preguntas frecuentes</h2>
   <div>
-    <details open><summary>¿Cómo trabajamos?</summary><p>Primero hablamos 20 minutos para ver si podemos ayudarte. Si es así, dejamos todo listo: los anuncios, el asistente de WhatsApp, las reservas conectadas a tu agenda y los reportes. Al empezar pagas la implementación, una sola vez, y desde que salen los anuncios, la inversión en anuncios, directo a Meta. Cuando llegas a 100 pacientes nuevos se suman la mensualidad por todo el servicio y un pago por cada cita confirmada. Los precios dependen de tu clínica y te los mostramos en la llamada.</p></details>
+    <details><summary>Ya probé con agencias y no funcionó.</summary><p>Una agencia hace los anuncios y ahí termina. Los pacientes se pierden después: en el chat que nadie contestó, en la reserva que no se hizo, en la cita que nadie recordó. Nosotros hacemos todo el camino, y por eso podemos garantizar el resultado.</p></details>
+    <details><summary>Mi recepción ya contesta el WhatsApp.</summary><p>El asistente se ocupa de lo de siempre a cualquier hora: dudas, horarios y reservas. Tu equipo queda libre para atender, y si alguien pide hablar con una persona, le avisa.</p></details>
+    <details><summary>¿Cuánto cuesta?</summary><p>Depende de tu clínica: el tratamiento, la zona y cuántos pacientes puedes atender. Te mostramos los números en la llamada de 20 minutos. Lo que no cambia: la mensualidad y las citas se pagan recién con el paciente 100.</p></details>
     <details><summary>¿Qué cuenta como paciente nuevo?</summary><p>Una persona que nunca se atendió en tu clínica, que nos escribió, reservó un día y una hora en tu agenda y confirmó que viene.</p></details>
-    <details><summary>¿Cuáles son las condiciones de la garantía?</summary><p>Que se mantenga la inversión mensual en anuncios que acordamos, que depende de tu especialidad y tu zona, y que tengas lugar en la agenda para atender a los pacientes. Los 30 días empiezan cuando salen los anuncios. Mientras no lleguemos a 100, no pagas la mensualidad ni las citas: solo la implementación y los anuncios. Todo queda por escrito antes de empezar.</p></details>
-    <details><summary>¿El asistente reemplaza a mi recepción?</summary><p>Responde lo de siempre a cualquier hora y agenda las citas. Si alguien pregunta algo que no sabe o pide hablar con una persona, le avisa a tu equipo.</p></details>
     <details><summary>¿Tengo que cambiar mi agenda?</summary><p>No. Trabajamos con la que ya usas, o te ayudamos a adaptar tu sistema.</p></details>
   </div>
 </section>
 
 <section class="cierre" id="empezar">
   <div class="wrap">
-    <h2>Cada mensaje que contestas tarde es un paciente que se va con otra clínica.</h2>
+    <h2>Tú atiendes. Nosotros hacemos el resto.</h2>
     <div>
-      <p>Agenda 20 minutos y vemos cómo llevar 100 pacientes nuevos a tu agenda.</p>
+      <p>Agenda 20 minutos y te mostramos cómo llegaríamos a 100 pacientes nuevos en tu clínica.</p>
       <a class="cta" href="/aplicar/">Quiero mis 100 pacientes</a>
     </div>
   </div>
